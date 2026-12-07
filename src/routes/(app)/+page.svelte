@@ -249,13 +249,13 @@
         >
     </p>
     <p class="maintenance">
-        ⚠️ kappa.lol and segs.lol are frozen by the .lol TLD owner<br>
-        Meanwhile, use this domain or <a
+        ⚠️ Some domains have been withdrawn by their owners<br>
+        As a replacment, you can use <a
             href="/"
             on:click={(e) => {
                 e.preventDefault();
                 domainsDialog.showModal();
-            }}>a different one</a
+            }}>any of these domains</a
         >
     </p>
     <p>
@@ -306,7 +306,7 @@
 
     .maintenance {
         font-weight: 700;
-        border-left: 3px solid #ffcc32;
+        border-left: 3px solid #ff3232;
         padding: 0 10px;
         margin: 5px;
     }

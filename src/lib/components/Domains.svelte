@@ -6,21 +6,30 @@
 
 <p>
     <a href="https://segs.lol">segs.lol</a> (offline)<br>
-    <a href="https://kappa.lol">kappa.lol</a>* (offline)<br>
     <a href="https://kappalol.com">kappalol.com</a><br>
     <a href="https://kappa.gay">kappa.gay</a><br>
     <a href="https://kappa.soy">kappa.soy</a><br>
-    <a href="https://femboy.beauty">femboy.beauty</a>*<br>
-    <a href="https://gachi.gay">gachi.gay</a>*<br>
     <a href="https://potat.gay">potat.gay</a>*<br>
     <a href="https://potat.irish">potat.irish</a>*<br>
     <a href="https://failed.gay">failed.gay</a><br>
     <a href="https://agraelus.gay">agraelus.gay</a><br>
-    <a href="https://i.ringomar.com">i.ringomar.com</a>*<br>
-    <a href="https://i.ringomar.com">i.spanix.team</a>*<br>
+    <a href="https://i.spanix.team">i.spanix.team</a>*<br>
+    <a href="https://imgur.gay">imgur.gay</a>*<br>
 </p>
 
-<p>* Domains we don't own that may go offline without notice</p>
+<p>
+    * Domains we don't own that may go offline without notice<br><br>
+    You can request a new domain name or add your own by contacting<br>me at request@menstudio.eu
+</p>
+<br>
+<p>
+    <b>Discontinued by their owners</b><br>
+    kappa.lol<br>
+    femboy.beauty<br>
+    gachi.gay<br>
+    <br>
+    i.ringomar.com<br>
+</p>
 
 <style lang="scss">
     .title {
