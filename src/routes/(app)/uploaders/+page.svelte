@@ -94,14 +94,14 @@
         <summary>
             <a
                 target="_blank"
-                href="https://play.google.com/store/apps/details?id=com.flxrs.dankchat&ref=kappa.lol"
+                href="https://play.google.com/store/apps/details?id=com.flxrs.dankchat&ref=kappalol.com"
                 data-umami-event="dankchat-link">DankChat</a
             >
         </summary>
         <p>
             Native Twitch chat client for mobile -- <br />Same configuration
             format as Chatterino, uploader defaults to
-            <a target="_blank" href="https://kappa.lol/">kappa.lol</a>.
+            <a target="_blank" href="https://kappalol.com/">kappalol.com</a>.
         </p>
     </details>
 </div>

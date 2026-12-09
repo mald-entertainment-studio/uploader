@@ -12,7 +12,7 @@ const config = {
             strict: true,
         }),
         prerender: {
-            origin: "https://kappa.lol",
+            origin: "https://kappalol.com",
         }
     },
 };
