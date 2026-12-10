@@ -15,6 +15,7 @@
     <a href="https://agraelus.gay">agraelus.gay</a><br>
     <a href="https://i.spanix.team">i.spanix.team</a>*<br>
     <a href="https://imgur.gay">imgur.gay</a>*<br>
+    <a href="https://puppy.wf">puppy.wf</a>*<br>
 </p>
 
 <p>
