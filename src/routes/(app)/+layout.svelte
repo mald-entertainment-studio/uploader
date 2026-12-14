@@ -9,6 +9,7 @@
     import { onMount } from "svelte";
     import Dialog from "$lib/components/Dialog.svelte";
     import Donate from "$lib/components/Donate.svelte";
+    import GitHub from "$lib/components/GitHub.svelte";
 
     /** @typedef {import("$lib/types.js").Theme} Theme */
 
@@ -81,9 +82,13 @@
                 <ul class="nav-links">
                     <li>
                         <a
+                            class="github-link"
                             href="https://github.com/Mald-Entertainment-Studio/uploader"
-                            target="_blank">GitHub</a
+                            target="_blank"
                         >
+                            <GitHub />
+                            GitHub
+                        </a>
                     </li>
                     <li>
                         <a
@@ -272,6 +277,12 @@
             flex-direction: column;
             padding: 0.25rem 0.5rem;
         }
+    }
+
+    .github-link {
+        display: flex;
+        align-items: center;
+        gap: 4px;
     }
 
     .option {
