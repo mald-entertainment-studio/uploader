@@ -2,6 +2,7 @@
     import { page } from "$app/stores";
     import Dialog from "$lib/components/Dialog.svelte";
     import Terms from "$lib/components/Terms.svelte";
+    import Aup from "$lib/components/Aup.svelte";
     import Domains from "$lib/components/Domains.svelte";
     import { logError } from "$lib/components/errorLog";
     import Errors from "$lib/components/Errors.svelte";
@@ -27,6 +28,9 @@
 
     /** @type {HTMLDialogElement} */
     let tosDialog;
+
+    /** @type {HTMLDialogElement} */
+    let aupDialog;
 
     /** @type {HTMLDialogElement} */
     let domainsDialog;
@@ -232,6 +236,12 @@
     </section>
 </Dialog>
 
+<Dialog bind:node={aupDialog}>
+    <section class="aup">
+        <Aup></Aup>
+    </section>
+</Dialog>
+
 <Dialog bind:node={domainsDialog}>
     <section>
         <Domains></Domains>
@@ -246,6 +256,13 @@
                 e.preventDefault();
                 tosDialog.showModal();
             }}>Terms and Privacy Policy</a
+        >
+        <a
+            href="/aup"
+            on:click={(e) => {
+                e.preventDefault();
+                aupDialog.showModal();
+            }}>Acceptable Use Policy</a
         >
     </p>
     <p class="maintenance">
@@ -349,7 +366,7 @@
         max-width: 350px;
     }
 
-    .terms {
+    .aup, .terms {
         font-size: 0.9rem;
     }
 </style>
